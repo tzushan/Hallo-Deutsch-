@@ -1,0 +1,316 @@
+body {
+  font-family: "微軟正黑體", "Arial", sans-serif;
+  background-color: #f4f1ea;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+#wrap {
+  width: 960px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+#flag-bar {
+  height: 12px;
+  background: linear-gradient(to right, #000000 33.3%, #dd0000 33.3%, #dd0000 66.6%, #ffce00 66.6%);
+}
+
+header {
+  background-color: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 5px #000000;
+}
+
+header p {
+  margin: 8px 0 0 0;
+  color: #ffce00;
+  font-style: italic;
+  font-size: 16px;
+}
+
+nav {
+  background-color: #dd0000;
+  overflow: hidden;
+  border-bottom: 4px solid #ffce00;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  float: left;
+  width: 33.33%;
+  text-align: center;
+}
+
+nav li a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 14px 0;
+  letter-spacing: 2px;
+}
+
+nav li a:hover {
+  background-color: #ffce00;
+  color: #000000;
+}
+
+nav li a.current {
+  background-color: #990000;
+  text-decoration: underline;
+}
+
+article {
+  padding: 30px 40px;
+  clear: both;
+}
+
+h2 {
+  color: #990000;
+  border-left: 6px solid #ffce00;
+  padding-left: 12px;
+  font-size: 26px;
+  margin-top: 25px;
+}
+
+p.intro {
+  text-indent: 2em;
+  font-size: 16px;
+  text-align: justify;
+}
+
+.der { color: #0055aa; font-weight: bold; }
+.die { color: #cc0000; font-weight: bold; }
+.das { color: #007733; font-weight: bold; }
+.adj { color: #555555; font-weight: bold; }
+
+.gender-box {
+  float: left;
+  width: 240px;
+  margin: 10px 10px 20px 10px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.box-der { background-color: #e6f0ff; border-top: 5px solid #0055aa; }
+.box-die { background-color: #ffe6e6; border-top: 5px solid #cc0000; }
+.box-das { background-color: #e6f7ed; border-top: 5px solid #007733; }
+
+.gender-box h3 {
+  margin-top: 0;
+  text-align: center;
+  font-size: 22px;
+}
+
+.clear-both {
+  clear: both;
+}
+
+.video-box {
+  text-align: center;
+  margin: 25px auto;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border: 1px dashed #999999;
+  border-radius: 8px;
+}
+
+.btn-group {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  font-family: "微軟正黑體", sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 8px 18px;
+  margin: 5px;
+  border: 2px solid #333333;
+  border-radius: 5px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background-color: #222222;
+  color: #ffce00;
+}
+
+.reset-btn {
+  font-family: "微軟正黑體", sans-serif;
+  font-size: 14px;
+  padding: 8px 15px;
+  margin-left: 10px;
+  border: 1px solid #999999;
+  border-radius: 5px;
+  background-color: #eeeeee;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #dddddd;
+}
+
+.card-list {
+  overflow: hidden;
+  padding: 5px;
+}
+
+.card {
+  float: left;
+  width: 235px;
+  height: 120px;
+  margin: 10px;
+  padding: 12px;
+  border: 2px solid #cccccc;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  text-align: center;
+  position: relative;
+}
+
+.card:hover {
+  border-color: #ffce00;
+}
+
+.card .back {
+  display: none;
+}
+
+.card.flipped {
+  background-color: #fffde7;
+  border-color: #dd0000;
+}
+
+.card.flipped .front {
+  display: none;
+}
+
+.card.flipped .back {
+  display: block;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.bg-der { background-color: #0055aa; }
+.bg-die { background-color: #cc0000; }
+.bg-das { background-color: #007733; }
+.bg-adj { background-color: #666666; }
+
+.word-de {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: "Times New Roman", "Arial", serif;
+  margin: 6px 0;
+}
+
+.word-zh {
+  font-size: 20px;
+  font-weight: bold;
+  color: #990000;
+  margin: 4px 0;
+}
+
+.word-note {
+  font-size: 13px;
+  color: #555555;
+  margin: 0;
+}
+
+.tip {
+  font-size: 12px;
+  color: #999999;
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+}
+
+/* 表格樣式（page2.html） */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0 30px 0;
+  font-size: 15px;
+}
+
+table th {
+  background-color: #222222;
+  color: #ffce00;
+  padding: 10px;
+  border: 1px solid #444444;
+  text-align: left;
+}
+
+table td {
+  padding: 10px;
+  border: 1px solid #cccccc;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tr:hover {
+  background-color: #fff8dc;
+}
+
+.back-top {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.back-top a {
+  color: #dd0000;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #dd0000;
+  padding: 5px 12px;
+  border-radius: 4px;
+}
+
+.back-top a:hover {
+  background-color: #dd0000;
+  color: #ffffff;
+}
+
+footer {
+  background-color: #222222;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-top: 4px solid #ffce00;
+}

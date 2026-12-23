@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <title>單字翻牌牆 — Hallo Deutsch！</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="flag-bar"></div>
+    <header id="top">
+      <h1>詞性單字翻牌牆</h1>
+      <p>點擊卡片即可翻面查看中文解釋（滑鼠移過不會自動翻面）</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">首頁：詞性與發音</a></li>
+        <li><a href="page1.html" class="current">單字翻牌牆 (30字)</a></li>
+        <li><a href="page2.html">旅遊與生活實用句</a></li>
+      </ul>
+    </nav>
+
+    <article>
+      <div class="btn-group">
+        <button class="filter-btn active" onclick="filterCards('all', this)">全部顯示 (30)</button>
+        <button class="filter-btn" onclick="filterCards('cafe', this)">咖啡廳點餐 (10)</button>
+        <button class="filter-btn" onclick="filterCards('campus', this)">校園生活 (10)</button>
+        <button class="filter-btn" onclick="filterCards('daily', this)">日常與居家 (10)</button>
+        <button class="reset-btn" onclick="resetCards()">↺ 全部翻回正面</button>
+      </div>
+
+      <div class="card-list">
+        <!-- 咖啡廳點餐 10 個 -->
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Kaffee</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">咖啡</div><p class="word-note">Einen Kaffee, bitte.</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Tee</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">茶</div><p class="word-note">Grüner Tee（綠茶）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Milch</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">牛奶</div><p class="word-note">mit Milch（加牛奶）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Zucker</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">糖</div><p class="word-note">ohne Zucker（無糖）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Kellner</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">服務生</div><p class="word-note">陰性為 die Kellnerin</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Theke</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">櫃台／吧台</div><p class="word-note">an der Theke（在櫃台）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Rechnung</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">帳單／結帳</div><p class="word-note">Die Rechnung, bitte!</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-adj">形容詞</span><div class="word-de adj">heiß</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">熱的</div><p class="word-note">heißer Kaffee（熱咖啡）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-adj">形容詞</span><div class="word-de adj">kalt</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">冷的</div><p class="word-note">kaltes Wasser（冷水）</p></div>
+        </div>
+        <div class="card cafe" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-adj">形容詞</span><div class="word-de adj">groß / klein</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">大杯 / 小杯</div><p class="word-note">groß 大；klein 小</p></div>
+        </div>
+
+        <!-- 校園生活 10 個 -->
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Schule</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">學校</div><p class="word-note">in der Schule（在學校）</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Bibliothek</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">圖書館</div><p class="word-note">大學生常簡稱 Bib</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Klassenzimmer</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">教室</div><p class="word-note">Klasse + Zimmer</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Lehrer</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">老師</div><p class="word-note">女老師為 die Lehrerin</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Student</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">大學生</div><p class="word-note">女大生為 die Studentin</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Jugendliche</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">青少年</div><p class="word-note">複數 die Jugendlichen</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Stift</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">筆</div><p class="word-note">泛指筆類（原子筆、鉛筆）</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Heft</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">筆記本</div><p class="word-note">寫字用的簿子</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Buch</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">書本／課本</div><p class="word-note">複數 die Bücher</p></div>
+        </div>
+        <div class="card campus" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Rucksack</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">背包／書包</div><p class="word-note">Rücken（背）+ Sack（袋）</p></div>
+        </div>
+
+        <!-- 日常與居家 10 個 -->
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Wasser</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">水</div><p class="word-note">stilles Wasser（礦泉水）</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Brot</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">麵包</div><p class="word-note">德國主食之一</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Apfel</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">蘋果</div><p class="word-note">Apfelsaft（蘋果汁）</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Zeit</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">時間</div><p class="word-note">keine Zeit（沒時間）</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Geld</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">錢</div><p class="word-note">Bargeld（現金）</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-das">das 中性</span><div class="word-de das">das Handy</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">手機</div><p class="word-note">德文專屬的英語外來詞</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Schlüssel</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">鑰匙</div><p class="word-note">出門必帶物品</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-die">die 陰性</span><div class="word-de die">die Tür</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">門</div><p class="word-note">門牌或出入口</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Tisch</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">桌子</div><p class="word-note">Schreibtisch（書桌）</p></div>
+        </div>
+        <div class="card daily" onclick="this.classList.toggle('flipped')">
+          <div class="front"><span class="badge bg-der">der 陽性</span><div class="word-de der">der Stuhl</div><div class="tip">點擊翻面</div></div>
+          <div class="back"><div class="word-zh">椅子</div><p class="word-note">複數 die Stühle</p></div>
+        </div>
+      </div>
+
+      <div class="clear-both"></div>
+      <div class="back-top">
+        <a href="#top">▲ 回到頂部</a>
+      </div>
+    </article>
+
+    <footer>
+      網頁設計期末專題 — Hallo Deutsch！德文日常學習牆 &copy; 2025
+    </footer>
+  </div>
+
+  <script>
+    function filterCards(category, btn) {
+      var cards = document.querySelectorAll('.card');
+      for (var i = 0; i < cards.length; i++) {
+        if (category === 'all' || cards[i].classList.contains(category)) {
+          cards[i].style.display = 'block';
+        } else {
+          cards[i].style.display = 'none';
+        }
+      }
+      var btns = document.querySelectorAll('.filter-btn');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].classList.remove('active');
+      }
+      btn.classList.add('active');
+    }
+
+    function resetCards() {
+      var cards = document.querySelectorAll('.card');
+      for (var i = 0; i < cards.length; i++) {
+        cards[i].classList.remove('flipped');
+      }
+    }
+  </script>
+</body>
+</html>
